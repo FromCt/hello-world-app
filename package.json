@@ -7,6 +7,7 @@
     "dev": "vite",
     "build": "tsc -b && vite build --base './'",
     "build:deploy": "tsc -b && vite build --base '/hello-world-app/'",
+    "deploy": "gh-pages -d dist -m \"Deploy $(date +'%Y-%m-%d %H:%M')\"",
     "lint": "eslint .",
     "preview": "vite preview"
   },
@@ -24,6 +25,7 @@
     "eslint": "^9.39.4",
     "eslint-plugin-react-hooks": "^7.0.1",
     "eslint-plugin-react-refresh": "^0.5.2",
+    "gh-pages": "^6.3.0",
     "globals": "^17.4.0",
     "typescript": "~6.0.2",
     "typescript-eslint": "^8.58.0",
